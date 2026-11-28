@@ -189,5 +189,12 @@
     "cat": "broad",
     "index": "中证2000指数",
     "exchange": "sse"
+  },
+  {
+    "code": "588170",
+    "name": "科创半导体ETF华夏",
+    "cat": "industry",
+    "index": "科创半导体指数",
+    "exchange": "sse"
   }
 ]
