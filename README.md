@@ -101,7 +101,7 @@ python3.12 -m venv .venv
 
 ### 定时任务说明
 
-- `schedule` 触发：cron 表达式为 `30 10 * * *`（UTC），对应**北京时间每日 18:30**，
+- `schedule` 触发：cron 表达式为 `30 15 * * *`（UTC），对应**北京时间每日 23:30**，
   避开当日收盘后数据尚未落库的时间段。
 - 同时支持 `workflow_dispatch` 手动触发，方便在仓库的 Actions 页面手动运行一次。
 - 若本次抓取后 `data/` 目录内容与上次相比无变化（`git diff` 为空），则跳过 commit，
