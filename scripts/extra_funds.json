@@ -47,5 +47,12 @@
     "cat": "industry",
     "index": "电力指数",
     "exchange": "szse"
+  },
+  {
+    "code": "515880",
+    "name": "通信ETF国泰",
+    "cat": "industry",
+    "index": "通信指数",
+    "exchange": "sse"
   }
 ]

@@ -277,5 +277,14 @@
     "share": 77.0316,
     "share_chg_pct": -0.59,
     "share_delta": -0.456
+  },
+  {
+    "code": "515880",
+    "date": "2026-11-27",
+    "price": 0.421,
+    "chg_pct": 9.92,
+    "share": 617.9177,
+    "share_chg_pct": -0.05,
+    "share_delta": -0.28
   }
 ]
