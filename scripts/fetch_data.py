@@ -344,6 +344,73 @@ def _weekdays(start_date: str, end_date: str) -> list[str]:
     return days
 
 
+# 深交所官方日频份额：一次最多查 6 个月，按 170 天分段
+_SZSE_SCALE_CACHE: dict[tuple[str, str], dict[str, dict[str, float]]] = {}
+
+
+def _date_chunks(start_date: str, end_date: str, days: int = 170) -> list[tuple[str, str]]:
+    chunks: list[tuple[str, str]] = []
+    cur = datetime.strptime(start_date, "%Y-%m-%d")
+    end = datetime.strptime(end_date, "%Y-%m-%d")
+    while cur <= end:
+        chunk_end = min(cur + timedelta(days=days - 1), end)
+        chunks.append((cur.strftime("%Y-%m-%d"), chunk_end.strftime("%Y-%m-%d")))
+        cur = chunk_end + timedelta(days=1)
+    return chunks
+
+
+def _szse_scale_range(start_date: str, end_date: str) -> dict[str, dict[str, float]]:
+    """深交所官方日频份额，返回 {date: {code: 亿份}}；按区间缓存，多只基金共用。"""
+    key = (start_date, end_date)
+    if key in _SZSE_SCALE_CACHE:
+        return _SZSE_SCALE_CACHE[key]
+
+    result: dict[str, dict[str, float]] = {}
+    df = None
+    try:
+        import akshare as ak
+
+        df = ak.fund_scale_daily_szse(
+            start_date=start_date.replace("-", ""),
+            end_date=end_date.replace("-", ""),
+            symbol="ETF",
+        )
+    except Exception as e:  # noqa: BLE001
+        log.warning("[SZSE] %s~%s 份额抓取失败：%s", start_date, end_date, e)
+
+    if df is not None and not df.empty:
+        code_col = "基金代码" if "基金代码" in df.columns else None
+        date_col = "日期" if "日期" in df.columns else None
+        share_col = "基金份额" if "基金份额" in df.columns else None
+        if code_col and date_col and share_col:
+            for _, row in df.iterrows():
+                try:
+                    day = str(row[date_col])[:10]
+                    code = str(row[code_col]).zfill(6)
+                    result.setdefault(day, {})[code] = float(row[share_col]) / 1e8
+                except (TypeError, ValueError):
+                    continue
+
+    _SZSE_SCALE_CACHE[key] = result
+    return result
+
+
+def fetch_szse_share_history(code: str, start_date: str, end_date: str) -> dict[str, float]:
+    """深交所 ETF 份额历史（亿份）：官方日频接口 fund_scale_daily_szse，可回溯。"""
+    result: dict[str, float] = {}
+    for chunk_start, chunk_end in _date_chunks(start_date, end_date):
+        for day, code_map in _szse_scale_range(chunk_start, chunk_end).items():
+            share = code_map.get(code)
+            if share is not None:
+                result[day] = share
+
+    if result:
+        log.info("[%s] 深交所份额历史抓取成功，共 %d 条", code, len(result))
+    else:
+        log.warning("[%s] 深交所份额历史未获取到数据，将退回最新快照", code)
+    return result
+
+
 def fetch_sse_share_history(
     code: str,
     start_date: str,
@@ -482,16 +549,37 @@ def build_fund_history(fund: dict, existing_history: list[dict], today: str) -> 
         if share_map and share_start_date is None:
             share_start_date = min(share_map.keys())
     else:
-        # 深交所：历史份额从首次运行起逐日累积
+        # 深交所：优先官方日频份额（可回溯历史），接口失败时退回最新快照
         share_map = {d: row["share"] for d, row in existing_by_date.items() if row.get("share") is not None}
+
+        # 已有较多历史时只补最近 30 天（留 10 天重叠，防数据修订），避免每天全量重拉
+        hist_start = start_date
+        if len(share_map) >= 60:
+            last_day = max(share_map)
+            hist_start = max(
+                start_date,
+                (datetime.strptime(last_day, "%Y-%m-%d") - timedelta(days=10)).strftime("%Y-%m-%d"),
+            )
+        hist = fetch_szse_share_history(code, hist_start, today)
+        share_map.update(hist)
+        if share_start_date is None and hist:
+            share_start_date = min(hist.keys())
+
         latest = fetch_szse_latest_share(code)
         if latest is not None:
             snap_date, latest_share = latest
-            share_map[snap_date] = latest_share
-            if share_start_date is None:
-                share_start_date = snap_date
+            # 官方日频数据优先；快照只补官方还没发布的日期
+            if snap_date not in share_map:
+                share_map[snap_date] = latest_share
+                if share_start_date is None:
+                    share_start_date = snap_date
         elif not share_map:
-            log.warning("[%s] 深交所最新份额抓取失败，且无历史份额数据", code)
+            log.warning("[%s] 深交所份额抓取失败，且无历史份额数据", code)
+
+    # 统一校正份额起始日（深交所回填后可能比旧记录更早）
+    if share_map:
+        earliest_share = min(share_map.keys())
+        share_start_date = earliest_share if share_start_date is None else min(share_start_date, earliest_share)
 
     all_dates = sorted(set(price_map.keys()) | set(existing_by_date.keys()))
     merged: list[dict] = []

@@ -19,5 +19,33 @@
     "cat": "industry",
     "index": "科创半导体指数",
     "exchange": "sse"
+  },
+  {
+    "code": "159570",
+    "name": "创新药HK",
+    "cat": "industry",
+    "index": "创新药HK指数",
+    "exchange": "szse"
+  },
+  {
+    "code": "589720",
+    "name": "科创创新药ETF国泰",
+    "cat": "industry",
+    "index": "科创创新药指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "516620",
+    "name": "影视ETF国泰",
+    "cat": "industry",
+    "index": "影视指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "159611",
+    "name": "电力ETF",
+    "cat": "industry",
+    "index": "电力指数",
+    "exchange": "szse"
   }
 ]
