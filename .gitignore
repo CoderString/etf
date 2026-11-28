@@ -1,0 +1,12 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# 脚本写盘时的临时文件
+*.tmp

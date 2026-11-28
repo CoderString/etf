@@ -1,0 +1,193 @@
+[
+  {
+    "code": "510300",
+    "name": "沪深300ETF",
+    "cat": "broad",
+    "index": "沪深300指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "510050",
+    "name": "上证50ETF",
+    "cat": "broad",
+    "index": "上证50指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "510500",
+    "name": "中证500ETF",
+    "cat": "broad",
+    "index": "中证500指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "510880",
+    "name": "红利ETF",
+    "cat": "broad",
+    "index": "上证红利指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "588000",
+    "name": "科创50ETF",
+    "cat": "broad",
+    "index": "科创50指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "563350",
+    "name": "A50ETF华泰柏瑞",
+    "cat": "broad",
+    "index": "中证A50指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "563360",
+    "name": "A500ETF华泰柏瑞",
+    "cat": "broad",
+    "index": "中证A500指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "159919",
+    "name": "沪深300ETF(深)",
+    "cat": "broad",
+    "index": "沪深300指数",
+    "exchange": "szse",
+    "share_start_date": "2026-11-27"
+  },
+  {
+    "code": "159915",
+    "name": "创业板ETF",
+    "cat": "broad",
+    "index": "创业板指数",
+    "exchange": "szse",
+    "share_start_date": "2026-11-27"
+  },
+  {
+    "code": "159901",
+    "name": "深100ETF",
+    "cat": "broad",
+    "index": "深证100指数",
+    "exchange": "szse",
+    "share_start_date": "2026-11-27"
+  },
+  {
+    "code": "159912",
+    "name": "沪深300ETF易方达",
+    "cat": "broad",
+    "index": "沪深300指数",
+    "exchange": "szse",
+    "share_start_date": "2026-11-27"
+  },
+  {
+    "code": "159949",
+    "name": "创业板50ETF",
+    "cat": "broad",
+    "index": "创业板50指数",
+    "exchange": "szse",
+    "share_start_date": "2026-11-27"
+  },
+  {
+    "code": "512880",
+    "name": "证券ETF",
+    "cat": "industry",
+    "index": "中证全指证券公司指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "512480",
+    "name": "半导体ETF",
+    "cat": "industry",
+    "index": "中证全指半导体指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "512170",
+    "name": "医疗ETF",
+    "cat": "industry",
+    "index": "中证医疗指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "512690",
+    "name": "酒ETF",
+    "cat": "industry",
+    "index": "中证白酒指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "512800",
+    "name": "银行ETF",
+    "cat": "industry",
+    "index": "中证银行指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "515030",
+    "name": "新能源车ETF",
+    "cat": "industry",
+    "index": "中证新能源汽车指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "515790",
+    "name": "光伏ETF",
+    "cat": "industry",
+    "index": "中证光伏产业指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "515050",
+    "name": "5GETF",
+    "cat": "industry",
+    "index": "中证5G通信主题指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "159928",
+    "name": "消费ETF",
+    "cat": "industry",
+    "index": "中证主要消费指数",
+    "exchange": "szse",
+    "share_start_date": "2026-11-27"
+  },
+  {
+    "code": "159995",
+    "name": "芯片ETF",
+    "cat": "industry",
+    "index": "中证芯片产业指数",
+    "exchange": "szse",
+    "share_start_date": "2026-11-27"
+  },
+  {
+    "code": "159992",
+    "name": "创新药ETF",
+    "cat": "industry",
+    "index": "中证创新药产业指数",
+    "exchange": "szse",
+    "share_start_date": "2026-11-27"
+  },
+  {
+    "code": "159869",
+    "name": "游戏ETF",
+    "cat": "industry",
+    "index": "中证动漫游戏指数",
+    "exchange": "szse",
+    "share_start_date": "2026-11-27"
+  },
+  {
+    "code": "512100",
+    "name": "中证1000ETF南方",
+    "cat": "broad",
+    "index": "中证1000指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "563300",
+    "name": "中证2000ETF华泰柏瑞",
+    "cat": "broad",
+    "index": "中证2000指数",
+    "exchange": "sse"
+  }
+]

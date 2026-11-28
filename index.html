@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>指数基金 · 份额追踪看板</title>
+<link rel="stylesheet" href="./styles.css" />
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+</head>
+<body>
+<div class="app">
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-title">
+      <h1>指数基金 · 份额追踪看板</h1>
+    </div>
+    <div class="header-status">
+      <span class="as-of-date" id="asOfDate">数据截至 --</span>
+      <span class="sync-badge" id="syncBadge" data-state="loading">
+        <span class="dot"></span>
+        <span class="label">加载中</span>
+      </span>
+    </div>
+  </header>
+
+  <!-- Overview cards -->
+  <section class="overview" id="overviewCards">
+    <div class="overview-card" id="cardTotal">
+      <div class="card-title">跟踪基金</div>
+      <div class="card-main" id="cardTotalMain">--</div>
+      <div class="card-sub" id="cardTotalSub">宽基 -- / 行业 --</div>
+    </div>
+    <div class="overview-card" id="cardChg">
+      <div class="card-title">今日涨跌</div>
+      <div class="card-main" id="cardChgMain">--</div>
+      <div class="card-sub-rows" id="cardChgSub">
+        <div class="sub-row"><span class="tag broad">宽基</span><span class="up">↑--</span><span class="down">↓--</span></div>
+        <div class="sub-row"><span class="tag industry">行业</span><span class="up">↑--</span><span class="down">↓--</span></div>
+      </div>
+    </div>
+    <div class="overview-card" id="cardShareNet">
+      <div class="card-title">今日份额净增</div>
+      <div class="card-main" id="cardShareNetMain">-- 亿份</div>
+      <div class="card-sub" id="cardShareNetSub">宽基 -- / 行业 --</div>
+    </div>
+    <div class="overview-card" id="cardAnomaly">
+      <div class="card-title">份额异动 <span class="hint">|变动率|≥1.5%</span></div>
+      <div class="card-main" id="cardAnomalyMain">--</div>
+      <div class="card-sub" id="cardAnomalySub">宽基 -- / 行业 --</div>
+    </div>
+  </section>
+
+  <!-- Main content -->
+  <main class="main">
+
+    <!-- Fund list (left) -->
+    <section class="fund-panel">
+      <div class="fund-panel-header">
+        <div class="filter-bar" id="filterBar" role="tablist">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部 <span class="count" id="countAll">0</span></button>
+          <button class="filter-btn" data-filter="broad" role="tab" aria-selected="false">宽基 <span class="count" id="countBroad">0</span></button>
+          <button class="filter-btn" data-filter="industry" role="tab" aria-selected="false">行业 <span class="count" id="countIndustry">0</span></button>
+        </div>
+        <button class="add-fund-btn" id="addFundBtn">＋添加基金</button>
+      </div>
+      <div class="fund-list" id="fundList">
+        <!-- rendered dynamically -->
+      </div>
+    </section>
+
+    <!-- Detail panel (right) -->
+    <section class="detail-panel" id="detailPanel">
+      <div class="detail-empty" id="detailEmpty">
+        <p>请选择左侧基金查看详情</p>
+      </div>
+
+      <div class="detail-content" id="detailContent" style="display:none;">
+        <div class="detail-header">
+          <div class="detail-header-main">
+            <h2 id="detailName">--</h2>
+            <span class="detail-code" id="detailCode">------</span>
+            <span class="cat-tag" id="detailCatTag">--</span>
+          </div>
+          <div class="detail-header-sub">
+            <span id="detailIndex">跟踪指数：--</span>
+          </div>
+          <div class="detail-header-price">
+            <span class="price" id="detailPrice">--</span>
+            <span class="chg" id="detailChg">--</span>
+          </div>
+        </div>
+
+        <div class="range-selector" id="rangeSelector" role="tablist">
+          <button class="range-btn" data-range="30">30D</button>
+          <button class="range-btn" data-range="60">60D</button>
+          <button class="range-btn" data-range="120">120D</button>
+          <button class="range-btn" data-range="all">全部</button>
+        </div>
+
+        <div class="chart-wrap">
+          <div class="chart-skeleton" id="chartSkeleton"></div>
+          <div class="chart-main" id="chartMain"></div>
+        </div>
+        <div class="chart-wrap chart-wrap-sub">
+          <div class="chart-sub" id="chartSub"></div>
+        </div>
+
+        <div class="metrics-grid" id="metricsGrid">
+          <div class="metric-card">
+            <div class="metric-label">区间涨跌幅</div>
+            <div class="metric-value" id="metricRangeChg">--</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">区间份额净变动</div>
+            <div class="metric-value" id="metricRangeShare">--</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">当前份额</div>
+            <div class="metric-value" id="metricCurrentShare">--</div>
+            <div class="metric-note" id="metricShareNote"></div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">当前规模</div>
+            <div class="metric-value" id="metricCurrentScale">--</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">跟踪指数</div>
+            <div class="metric-value metric-value-small" id="metricIndex">--</div>
+          </div>
+        </div>
+
+        <div class="detail-error" id="detailError" style="display:none;">
+          <p>数据加载失败，请稍后重试</p>
+          <button id="detailRetryBtn">重试</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- Add fund modal -->
+<div class="modal-overlay" id="modalOverlay" style="display:none;">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-header">
+      <h3 id="modalTitle">添加基金</h3>
+      <button class="modal-close" id="modalCloseBtn" aria-label="关闭">×</button>
+    </div>
+    <div class="modal-search">
+      <input type="text" id="modalSearchInput" placeholder="按代码或名称搜索..." autocomplete="off" />
+    </div>
+    <div class="modal-list" id="modalList">
+      <!-- rendered dynamically -->
+    </div>
+    <div class="modal-footer">
+      <span class="modal-selected-count" id="modalSelectedCount">已选 0 只</span>
+      <div class="modal-actions">
+        <button class="btn-secondary" id="modalCancelBtn">取消</button>
+        <button class="btn-primary" id="modalConfirmBtn">确认添加</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="./app.js"></script>
+</body>
+</html>

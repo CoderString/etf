@@ -1,0 +1,16 @@
+[
+  {
+    "code": "512100",
+    "name": "中证1000ETF南方",
+    "cat": "broad",
+    "index": "中证1000指数",
+    "exchange": "sse"
+  },
+  {
+    "code": "563300",
+    "name": "中证2000ETF华泰柏瑞",
+    "cat": "broad",
+    "index": "中证2000指数",
+    "exchange": "sse"
+  }
+]

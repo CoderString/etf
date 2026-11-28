@@ -1,0 +1,67 @@
+name: Update ETF Data
+
+on:
+  schedule:
+    # 每日北京时间 18:30 运行（UTC 10:30）
+    - cron: "30 10 * * *"
+  workflow_dispatch:
+    inputs:
+      codes:
+        description: "新增基金代码（逗号分隔，如 563300,512100；留空=只更新现有数据）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install akshare ashare-data-lite || pip install akshare
+          pip install pandas requests
+
+      - name: Add new funds (optional)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.codes != '' }}
+        run: |
+          CODES="${{ inputs.codes }}"
+          python scripts/add_fund.py ${CODES//,/ }
+
+      - name: Run fetch script
+        run: |
+          python scripts/fetch_data.py
+
+      - name: Check for data changes
+        id: diff
+        run: |
+          if git diff --quiet -- data scripts/extra_funds.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push data changes
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data scripts/extra_funds.json
+          git commit -m "chore: update ETF data $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
+
+      - name: No changes
+        if: steps.diff.outputs.changed == 'false'
+        run: echo "数据无变化，跳过 commit。"

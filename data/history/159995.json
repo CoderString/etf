@@ -1,0 +1,1252 @@
+[
+  {
+    "date": "2025-11-18",
+    "price": 1.687,
+    "share": null
+  },
+  {
+    "date": "2025-11-19",
+    "price": 1.675,
+    "share": null
+  },
+  {
+    "date": "2025-11-20",
+    "price": 1.653,
+    "share": null
+  },
+  {
+    "date": "2025-11-21",
+    "price": 1.585,
+    "share": null
+  },
+  {
+    "date": "2025-11-24",
+    "price": 1.594,
+    "share": null
+  },
+  {
+    "date": "2025-11-25",
+    "price": 1.608,
+    "share": null
+  },
+  {
+    "date": "2025-11-26",
+    "price": 1.633,
+    "share": null
+  },
+  {
+    "date": "2025-11-27",
+    "price": 1.639,
+    "share": null
+  },
+  {
+    "date": "2025-11-28",
+    "price": 1.657,
+    "share": null
+  },
+  {
+    "date": "2025-12-01",
+    "price": 1.687,
+    "share": null
+  },
+  {
+    "date": "2025-12-02",
+    "price": 1.66,
+    "share": null
+  },
+  {
+    "date": "2025-12-03",
+    "price": 1.649,
+    "share": null
+  },
+  {
+    "date": "2025-12-04",
+    "price": 1.685,
+    "share": null
+  },
+  {
+    "date": "2025-12-05",
+    "price": 1.681,
+    "share": null
+  },
+  {
+    "date": "2025-12-08",
+    "price": 1.72,
+    "share": null
+  },
+  {
+    "date": "2025-12-09",
+    "price": 1.72,
+    "share": null
+  },
+  {
+    "date": "2025-12-10",
+    "price": 1.719,
+    "share": null
+  },
+  {
+    "date": "2025-12-11",
+    "price": 1.688,
+    "share": null
+  },
+  {
+    "date": "2025-12-12",
+    "price": 1.709,
+    "share": null
+  },
+  {
+    "date": "2025-12-15",
+    "price": 1.669,
+    "share": null
+  },
+  {
+    "date": "2025-12-16",
+    "price": 1.637,
+    "share": null
+  },
+  {
+    "date": "2025-12-17",
+    "price": 1.679,
+    "share": null
+  },
+  {
+    "date": "2025-12-18",
+    "price": 1.663,
+    "share": null
+  },
+  {
+    "date": "2025-12-19",
+    "price": 1.665,
+    "share": null
+  },
+  {
+    "date": "2025-12-22",
+    "price": 1.714,
+    "share": null
+  },
+  {
+    "date": "2025-12-23",
+    "price": 1.726,
+    "share": null
+  },
+  {
+    "date": "2025-12-24",
+    "price": 1.749,
+    "share": null
+  },
+  {
+    "date": "2025-12-25",
+    "price": 1.743,
+    "share": null
+  },
+  {
+    "date": "2025-12-26",
+    "price": 1.733,
+    "share": null
+  },
+  {
+    "date": "2025-12-29",
+    "price": 1.735,
+    "share": null
+  },
+  {
+    "date": "2025-12-30",
+    "price": 1.756,
+    "share": null
+  },
+  {
+    "date": "2025-12-31",
+    "price": 1.732,
+    "share": null
+  },
+  {
+    "date": "2026-01-05",
+    "price": 1.81,
+    "share": null
+  },
+  {
+    "date": "2026-01-06",
+    "price": 1.852,
+    "share": null
+  },
+  {
+    "date": "2026-01-07",
+    "price": 1.889,
+    "share": null
+  },
+  {
+    "date": "2026-01-08",
+    "price": 1.894,
+    "share": null
+  },
+  {
+    "date": "2026-01-09",
+    "price": 1.902,
+    "share": null
+  },
+  {
+    "date": "2026-01-12",
+    "price": 1.937,
+    "share": null
+  },
+  {
+    "date": "2026-01-13",
+    "price": 1.872,
+    "share": null
+  },
+  {
+    "date": "2026-01-14",
+    "price": 1.9,
+    "share": null
+  },
+  {
+    "date": "2026-01-15",
+    "price": 1.922,
+    "share": null
+  },
+  {
+    "date": "2026-01-16",
+    "price": 1.987,
+    "share": null
+  },
+  {
+    "date": "2026-01-19",
+    "price": 1.98,
+    "share": null
+  },
+  {
+    "date": "2026-01-20",
+    "price": 1.964,
+    "share": null
+  },
+  {
+    "date": "2026-01-21",
+    "price": 2.057,
+    "share": null
+  },
+  {
+    "date": "2026-01-22",
+    "price": 2.045,
+    "share": null
+  },
+  {
+    "date": "2026-01-23",
+    "price": 2.043,
+    "share": null
+  },
+  {
+    "date": "2026-01-26",
+    "price": 2.002,
+    "share": null
+  },
+  {
+    "date": "2026-01-27",
+    "price": 2.033,
+    "share": null
+  },
+  {
+    "date": "2026-01-28",
+    "price": 2.068,
+    "share": null
+  },
+  {
+    "date": "2026-01-29",
+    "price": 1.985,
+    "share": null
+  },
+  {
+    "date": "2026-01-30",
+    "price": 2.01,
+    "share": null
+  },
+  {
+    "date": "2026-02-02",
+    "price": 1.911,
+    "share": null
+  },
+  {
+    "date": "2026-02-03",
+    "price": 1.936,
+    "share": null
+  },
+  {
+    "date": "2026-02-04",
+    "price": 1.898,
+    "share": null
+  },
+  {
+    "date": "2026-02-05",
+    "price": 1.87,
+    "share": null
+  },
+  {
+    "date": "2026-02-06",
+    "price": 1.85,
+    "share": null
+  },
+  {
+    "date": "2026-02-09",
+    "price": 1.915,
+    "share": null
+  },
+  {
+    "date": "2026-02-10",
+    "price": 1.927,
+    "share": null
+  },
+  {
+    "date": "2026-02-11",
+    "price": 1.9,
+    "share": null
+  },
+  {
+    "date": "2026-02-12",
+    "price": 1.933,
+    "share": null
+  },
+  {
+    "date": "2026-02-13",
+    "price": 1.936,
+    "share": null
+  },
+  {
+    "date": "2026-02-24",
+    "price": 1.943,
+    "share": null
+  },
+  {
+    "date": "2026-02-25",
+    "price": 1.95,
+    "share": null
+  },
+  {
+    "date": "2026-02-26",
+    "price": 1.977,
+    "share": null
+  },
+  {
+    "date": "2026-02-27",
+    "price": 1.962,
+    "share": null
+  },
+  {
+    "date": "2026-03-02",
+    "price": 1.932,
+    "share": null
+  },
+  {
+    "date": "2026-03-03",
+    "price": 1.828,
+    "share": null
+  },
+  {
+    "date": "2026-03-04",
+    "price": 1.816,
+    "share": null
+  },
+  {
+    "date": "2026-03-05",
+    "price": 1.855,
+    "share": null
+  },
+  {
+    "date": "2026-03-06",
+    "price": 1.853,
+    "share": null
+  },
+  {
+    "date": "2026-03-09",
+    "price": 1.81,
+    "share": null
+  },
+  {
+    "date": "2026-03-10",
+    "price": 1.854,
+    "share": null
+  },
+  {
+    "date": "2026-03-11",
+    "price": 1.834,
+    "share": null
+  },
+  {
+    "date": "2026-03-12",
+    "price": 1.813,
+    "share": null
+  },
+  {
+    "date": "2026-03-13",
+    "price": 1.8,
+    "share": null
+  },
+  {
+    "date": "2026-03-16",
+    "price": 1.832,
+    "share": null
+  },
+  {
+    "date": "2026-03-17",
+    "price": 1.782,
+    "share": null
+  },
+  {
+    "date": "2026-03-18",
+    "price": 1.818,
+    "share": null
+  },
+  {
+    "date": "2026-03-19",
+    "price": 1.774,
+    "share": null
+  },
+  {
+    "date": "2026-03-20",
+    "price": 1.746,
+    "share": null
+  },
+  {
+    "date": "2026-03-23",
+    "price": 1.663,
+    "share": null
+  },
+  {
+    "date": "2026-03-24",
+    "price": 1.684,
+    "share": null
+  },
+  {
+    "date": "2026-03-25",
+    "price": 1.722,
+    "share": null
+  },
+  {
+    "date": "2026-03-26",
+    "price": 1.683,
+    "share": null
+  },
+  {
+    "date": "2026-03-27",
+    "price": 1.685,
+    "share": null
+  },
+  {
+    "date": "2026-03-30",
+    "price": 1.68,
+    "share": null
+  },
+  {
+    "date": "2026-03-31",
+    "price": 1.621,
+    "share": null
+  },
+  {
+    "date": "2026-04-01",
+    "price": 1.67,
+    "share": null
+  },
+  {
+    "date": "2026-04-02",
+    "price": 1.624,
+    "share": null
+  },
+  {
+    "date": "2026-04-03",
+    "price": 1.619,
+    "share": null
+  },
+  {
+    "date": "2026-04-07",
+    "price": 1.642,
+    "share": null
+  },
+  {
+    "date": "2026-04-08",
+    "price": 1.744,
+    "share": null
+  },
+  {
+    "date": "2026-04-09",
+    "price": 1.743,
+    "share": null
+  },
+  {
+    "date": "2026-04-10",
+    "price": 1.774,
+    "share": null
+  },
+  {
+    "date": "2026-04-13",
+    "price": 1.786,
+    "share": null
+  },
+  {
+    "date": "2026-04-14",
+    "price": 1.825,
+    "share": null
+  },
+  {
+    "date": "2026-04-15",
+    "price": 1.815,
+    "share": null
+  },
+  {
+    "date": "2026-04-16",
+    "price": 1.836,
+    "share": null
+  },
+  {
+    "date": "2026-04-17",
+    "price": 1.848,
+    "share": null
+  },
+  {
+    "date": "2026-04-20",
+    "price": 1.881,
+    "share": null
+  },
+  {
+    "date": "2026-04-21",
+    "price": 1.854,
+    "share": null
+  },
+  {
+    "date": "2026-04-22",
+    "price": 1.904,
+    "share": null
+  },
+  {
+    "date": "2026-04-23",
+    "price": 1.879,
+    "share": null
+  },
+  {
+    "date": "2026-04-24",
+    "price": 1.912,
+    "share": null
+  },
+  {
+    "date": "2026-04-27",
+    "price": 2.006,
+    "share": null
+  },
+  {
+    "date": "2026-04-28",
+    "price": 1.98,
+    "share": null
+  },
+  {
+    "date": "2026-04-29",
+    "price": 1.97,
+    "share": null
+  },
+  {
+    "date": "2026-04-30",
+    "price": 2.073,
+    "share": null
+  },
+  {
+    "date": "2026-05-06",
+    "price": 2.204,
+    "share": null
+  },
+  {
+    "date": "2026-05-07",
+    "price": 2.237,
+    "share": null
+  },
+  {
+    "date": "2026-05-08",
+    "price": 2.173,
+    "share": null
+  },
+  {
+    "date": "2026-05-11",
+    "price": 2.311,
+    "share": null
+  },
+  {
+    "date": "2026-05-12",
+    "price": 2.326,
+    "share": null
+  },
+  {
+    "date": "2026-05-13",
+    "price": 2.384,
+    "share": null
+  },
+  {
+    "date": "2026-05-14",
+    "price": 2.321,
+    "share": null
+  },
+  {
+    "date": "2026-05-15",
+    "price": 2.315,
+    "share": null
+  },
+  {
+    "date": "2026-05-18",
+    "price": 2.344,
+    "share": null
+  },
+  {
+    "date": "2026-05-19",
+    "price": 2.43,
+    "share": null
+  },
+  {
+    "date": "2026-05-20",
+    "price": 2.547,
+    "share": null
+  },
+  {
+    "date": "2026-05-21",
+    "price": 2.477,
+    "share": null
+  },
+  {
+    "date": "2026-05-22",
+    "price": 2.536,
+    "share": null
+  },
+  {
+    "date": "2026-05-25",
+    "price": 2.727,
+    "share": null
+  },
+  {
+    "date": "2026-05-26",
+    "price": 2.707,
+    "share": null
+  },
+  {
+    "date": "2026-05-27",
+    "price": 2.631,
+    "share": null
+  },
+  {
+    "date": "2026-05-28",
+    "price": 2.637,
+    "share": null
+  },
+  {
+    "date": "2026-05-29",
+    "price": 2.491,
+    "share": null
+  },
+  {
+    "date": "2026-06-01",
+    "price": 2.357,
+    "share": null
+  },
+  {
+    "date": "2026-06-02",
+    "price": 2.396,
+    "share": null
+  },
+  {
+    "date": "2026-06-03",
+    "price": 2.483,
+    "share": null
+  },
+  {
+    "date": "2026-06-04",
+    "price": 2.53,
+    "share": null
+  },
+  {
+    "date": "2026-06-05",
+    "price": 2.403,
+    "share": null
+  },
+  {
+    "date": "2026-06-08",
+    "price": 2.293,
+    "share": null
+  },
+  {
+    "date": "2026-06-09",
+    "price": 2.41,
+    "share": null
+  },
+  {
+    "date": "2026-06-10",
+    "price": 2.387,
+    "share": null
+  },
+  {
+    "date": "2026-06-11",
+    "price": 2.399,
+    "share": null
+  },
+  {
+    "date": "2026-06-12",
+    "price": 2.383,
+    "share": null
+  },
+  {
+    "date": "2026-06-15",
+    "price": 2.514,
+    "share": null
+  },
+  {
+    "date": "2026-06-16",
+    "price": 2.536,
+    "share": null
+  },
+  {
+    "date": "2026-06-17",
+    "price": 2.69,
+    "share": null
+  },
+  {
+    "date": "2026-06-18",
+    "price": 2.816,
+    "share": null
+  },
+  {
+    "date": "2026-06-22",
+    "price": 2.92,
+    "share": null
+  },
+  {
+    "date": "2026-06-23",
+    "price": 2.853,
+    "share": null
+  },
+  {
+    "date": "2026-06-24",
+    "price": 3.012,
+    "share": null
+  },
+  {
+    "date": "2026-06-25",
+    "price": 3.175,
+    "share": null
+  },
+  {
+    "date": "2026-06-26",
+    "price": 3.127,
+    "share": null
+  },
+  {
+    "date": "2026-06-29",
+    "price": 3.298,
+    "share": null
+  },
+  {
+    "date": "2026-06-30",
+    "price": 3.39,
+    "share": null
+  },
+  {
+    "date": "2026-07-01",
+    "price": 3.321,
+    "share": null
+  },
+  {
+    "date": "2026-07-02",
+    "price": 3.019,
+    "share": null
+  },
+  {
+    "date": "2026-07-03",
+    "price": 3.0,
+    "share": null
+  },
+  {
+    "date": "2026-07-06",
+    "price": 3.009,
+    "share": null
+  },
+  {
+    "date": "2026-07-07",
+    "price": 1.501,
+    "share": null
+  },
+  {
+    "date": "2026-07-08",
+    "price": 1.493,
+    "share": null
+  },
+  {
+    "date": "2026-07-09",
+    "price": 1.642,
+    "share": null
+  },
+  {
+    "date": "2026-07-10",
+    "price": 1.535,
+    "share": null
+  },
+  {
+    "date": "2026-07-13",
+    "price": 1.458,
+    "share": null
+  },
+  {
+    "date": "2026-07-14",
+    "price": 1.481,
+    "share": null
+  },
+  {
+    "date": "2026-07-15",
+    "price": 1.397,
+    "share": null
+  },
+  {
+    "date": "2026-07-16",
+    "price": 1.317,
+    "share": null
+  },
+  {
+    "date": "2026-07-17",
+    "price": 1.22,
+    "share": null
+  },
+  {
+    "date": "2026-07-20",
+    "price": 1.197,
+    "share": null
+  },
+  {
+    "date": "2026-07-21",
+    "price": 1.317,
+    "share": null
+  },
+  {
+    "date": "2026-07-22",
+    "price": 1.312,
+    "share": null
+  },
+  {
+    "date": "2026-07-23",
+    "price": 1.262,
+    "share": null
+  },
+  {
+    "date": "2026-07-24",
+    "price": 1.27,
+    "share": null
+  },
+  {
+    "date": "2026-07-27",
+    "price": 1.278,
+    "share": null
+  },
+  {
+    "date": "2026-07-28",
+    "price": 1.176,
+    "share": null
+  },
+  {
+    "date": "2026-07-29",
+    "price": 1.152,
+    "share": null
+  },
+  {
+    "date": "2026-07-30",
+    "price": 1.08,
+    "share": null
+  },
+  {
+    "date": "2026-07-31",
+    "price": 1.118,
+    "share": null
+  },
+  {
+    "date": "2026-08-03",
+    "price": 1.039,
+    "share": null
+  },
+  {
+    "date": "2026-08-04",
+    "price": 1.095,
+    "share": null
+  },
+  {
+    "date": "2026-08-05",
+    "price": 1.165,
+    "share": null
+  },
+  {
+    "date": "2026-08-06",
+    "price": 1.177,
+    "share": null
+  },
+  {
+    "date": "2026-08-07",
+    "price": 1.212,
+    "share": null
+  },
+  {
+    "date": "2026-08-10",
+    "price": 1.205,
+    "share": null
+  },
+  {
+    "date": "2026-08-11",
+    "price": 1.187,
+    "share": null
+  },
+  {
+    "date": "2026-08-12",
+    "price": 1.209,
+    "share": null
+  },
+  {
+    "date": "2026-08-13",
+    "price": 1.192,
+    "share": null
+  },
+  {
+    "date": "2026-08-14",
+    "price": 1.203,
+    "share": null
+  },
+  {
+    "date": "2026-08-17",
+    "price": 1.263,
+    "share": null
+  },
+  {
+    "date": "2026-08-18",
+    "price": 1.264,
+    "share": null
+  },
+  {
+    "date": "2026-08-19",
+    "price": 1.163,
+    "share": null
+  },
+  {
+    "date": "2026-08-20",
+    "price": 1.151,
+    "share": null
+  },
+  {
+    "date": "2026-08-21",
+    "price": 1.159,
+    "share": null
+  },
+  {
+    "date": "2026-08-24",
+    "price": 1.117,
+    "share": null
+  },
+  {
+    "date": "2026-08-25",
+    "price": 1.118,
+    "share": null
+  },
+  {
+    "date": "2026-08-26",
+    "price": 1.131,
+    "share": null
+  },
+  {
+    "date": "2026-08-27",
+    "price": 1.181,
+    "share": null
+  },
+  {
+    "date": "2026-08-28",
+    "price": 1.154,
+    "share": null
+  },
+  {
+    "date": "2026-08-31",
+    "price": 1.168,
+    "share": null
+  },
+  {
+    "date": "2026-09-01",
+    "price": 1.14,
+    "share": null
+  },
+  {
+    "date": "2026-09-02",
+    "price": 1.121,
+    "share": null
+  },
+  {
+    "date": "2026-09-03",
+    "price": 1.115,
+    "share": null
+  },
+  {
+    "date": "2026-09-04",
+    "price": 1.086,
+    "share": null
+  },
+  {
+    "date": "2026-09-07",
+    "price": 1.12,
+    "share": null
+  },
+  {
+    "date": "2026-09-08",
+    "price": 1.106,
+    "share": null
+  },
+  {
+    "date": "2026-09-09",
+    "price": 1.1,
+    "share": null
+  },
+  {
+    "date": "2026-09-10",
+    "price": 1.095,
+    "share": null
+  },
+  {
+    "date": "2026-09-11",
+    "price": 1.077,
+    "share": null
+  },
+  {
+    "date": "2026-09-14",
+    "price": 1.056,
+    "share": null
+  },
+  {
+    "date": "2026-09-15",
+    "price": 1.077,
+    "share": null
+  },
+  {
+    "date": "2026-09-16",
+    "price": 1.124,
+    "share": null
+  },
+  {
+    "date": "2026-09-17",
+    "price": 1.114,
+    "share": null
+  },
+  {
+    "date": "2026-09-18",
+    "price": 1.152,
+    "share": null
+  },
+  {
+    "date": "2026-09-21",
+    "price": 1.157,
+    "share": null
+  },
+  {
+    "date": "2026-09-22",
+    "price": 1.167,
+    "share": null
+  },
+  {
+    "date": "2026-09-23",
+    "price": 1.161,
+    "share": null
+  },
+  {
+    "date": "2026-09-24",
+    "price": 1.132,
+    "share": null
+  },
+  {
+    "date": "2026-09-28",
+    "price": 1.079,
+    "share": null
+  },
+  {
+    "date": "2026-09-29",
+    "price": 1.088,
+    "share": null
+  },
+  {
+    "date": "2026-09-30",
+    "price": 1.053,
+    "share": null
+  },
+  {
+    "date": "2026-10-08",
+    "price": 1.005,
+    "share": null
+  },
+  {
+    "date": "2026-10-09",
+    "price": 0.999,
+    "share": null
+  },
+  {
+    "date": "2026-10-12",
+    "price": 0.973,
+    "share": null
+  },
+  {
+    "date": "2026-10-13",
+    "price": 0.971,
+    "share": null
+  },
+  {
+    "date": "2026-10-14",
+    "price": 0.939,
+    "share": null
+  },
+  {
+    "date": "2026-10-15",
+    "price": 0.923,
+    "share": null
+  },
+  {
+    "date": "2026-10-16",
+    "price": 0.917,
+    "share": null
+  },
+  {
+    "date": "2026-10-19",
+    "price": 0.897,
+    "share": null
+  },
+  {
+    "date": "2026-10-20",
+    "price": 0.903,
+    "share": null
+  },
+  {
+    "date": "2026-10-21",
+    "price": 0.906,
+    "share": null
+  },
+  {
+    "date": "2026-10-22",
+    "price": 0.882,
+    "share": null
+  },
+  {
+    "date": "2026-10-23",
+    "price": 0.909,
+    "share": null
+  },
+  {
+    "date": "2026-10-26",
+    "price": 0.875,
+    "share": null
+  },
+  {
+    "date": "2026-10-27",
+    "price": 0.834,
+    "share": null
+  },
+  {
+    "date": "2026-10-28",
+    "price": 0.868,
+    "share": null
+  },
+  {
+    "date": "2026-10-29",
+    "price": 0.825,
+    "share": null
+  },
+  {
+    "date": "2026-10-30",
+    "price": 0.783,
+    "share": null
+  },
+  {
+    "date": "2026-11-02",
+    "price": 0.799,
+    "share": null
+  },
+  {
+    "date": "2026-11-03",
+    "price": 0.76,
+    "share": null
+  },
+  {
+    "date": "2026-11-04",
+    "price": 0.836,
+    "share": null
+  },
+  {
+    "date": "2026-11-05",
+    "price": 0.858,
+    "share": null
+  },
+  {
+    "date": "2026-11-06",
+    "price": 0.832,
+    "share": null
+  },
+  {
+    "date": "2026-11-09",
+    "price": 0.833,
+    "share": null
+  },
+  {
+    "date": "2026-11-10",
+    "price": 0.841,
+    "share": null
+  },
+  {
+    "date": "2026-11-11",
+    "price": 0.871,
+    "share": null
+  },
+  {
+    "date": "2026-11-12",
+    "price": 0.881,
+    "share": null
+  },
+  {
+    "date": "2026-11-13",
+    "price": 0.863,
+    "share": null
+  },
+  {
+    "date": "2026-11-16",
+    "price": 0.812,
+    "share": null
+  },
+  {
+    "date": "2026-11-17",
+    "price": 0.821,
+    "share": null
+  },
+  {
+    "date": "2026-11-18",
+    "price": 0.84,
+    "share": null
+  },
+  {
+    "date": "2026-11-19",
+    "price": 0.849,
+    "share": null
+  },
+  {
+    "date": "2026-11-20",
+    "price": 0.814,
+    "share": null
+  },
+  {
+    "date": "2026-11-23",
+    "price": 0.813,
+    "share": null
+  },
+  {
+    "date": "2026-11-24",
+    "price": 0.823,
+    "share": null
+  },
+  {
+    "date": "2026-11-25",
+    "price": 0.773,
+    "share": null
+  },
+  {
+    "date": "2026-11-26",
+    "price": 0.76,
+    "share": null
+  },
+  {
+    "date": "2026-11-27",
+    "price": 0.836,
+    "share": 254.2113
+  }
+]
