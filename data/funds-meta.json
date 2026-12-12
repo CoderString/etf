@@ -54,7 +54,7 @@
     "cat": "broad",
     "index": "沪深300指数",
     "exchange": "szse",
-    "share_start_date": "2025-12-01"
+    "share_start_date": "2025-12-02"
   },
   {
     "code": "159915",
@@ -62,7 +62,7 @@
     "cat": "broad",
     "index": "创业板指数",
     "exchange": "szse",
-    "share_start_date": "2025-12-01"
+    "share_start_date": "2025-12-02"
   },
   {
     "code": "159901",
@@ -70,7 +70,7 @@
     "cat": "broad",
     "index": "深证100指数",
     "exchange": "szse",
-    "share_start_date": "2025-12-01"
+    "share_start_date": "2025-12-02"
   },
   {
     "code": "159912",
@@ -78,7 +78,7 @@
     "cat": "broad",
     "index": "沪深300指数",
     "exchange": "szse",
-    "share_start_date": "2025-12-01"
+    "share_start_date": "2025-12-02"
   },
   {
     "code": "159949",
@@ -86,7 +86,7 @@
     "cat": "broad",
     "index": "创业板50指数",
     "exchange": "szse",
-    "share_start_date": "2025-12-01"
+    "share_start_date": "2025-12-02"
   },
   {
     "code": "512880",
@@ -150,7 +150,7 @@
     "cat": "industry",
     "index": "中证主要消费指数",
     "exchange": "szse",
-    "share_start_date": "2025-12-01"
+    "share_start_date": "2025-12-02"
   },
   {
     "code": "159995",
@@ -158,7 +158,7 @@
     "cat": "industry",
     "index": "中证芯片产业指数",
     "exchange": "szse",
-    "share_start_date": "2025-12-01"
+    "share_start_date": "2025-12-02"
   },
   {
     "code": "159992",
@@ -166,7 +166,7 @@
     "cat": "industry",
     "index": "中证创新药产业指数",
     "exchange": "szse",
-    "share_start_date": "2025-12-01"
+    "share_start_date": "2025-12-02"
   },
   {
     "code": "159869",
@@ -174,7 +174,7 @@
     "cat": "industry",
     "index": "中证动漫游戏指数",
     "exchange": "szse",
-    "share_start_date": "2025-12-01"
+    "share_start_date": "2025-12-02"
   },
   {
     "code": "512100",
@@ -203,7 +203,7 @@
     "cat": "industry",
     "index": "创新药HK指数",
     "exchange": "szse",
-    "share_start_date": "2025-12-01"
+    "share_start_date": "2025-12-02"
   },
   {
     "code": "589720",
@@ -225,7 +225,7 @@
     "cat": "industry",
     "index": "电力指数",
     "exchange": "szse",
-    "share_start_date": "2025-12-01"
+    "share_start_date": "2025-12-02"
   },
   {
     "code": "515880",
