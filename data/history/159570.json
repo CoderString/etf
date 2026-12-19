@@ -1177,76 +1177,76 @@
   {
     "date": "2026-11-30",
     "price": 1.313,
-    "share": null
+    "share": 124.446
   },
   {
     "date": "2026-12-01",
     "price": 1.332,
-    "share": null
+    "share": 123.786
   },
   {
     "date": "2026-12-02",
     "price": 1.344,
-    "share": null
+    "share": 123.676
   },
   {
     "date": "2026-12-03",
     "price": 1.376,
-    "share": null
+    "share": 123.546
   },
   {
     "date": "2026-12-04",
     "price": 1.362,
-    "share": null
+    "share": 123.196
   },
   {
     "date": "2026-12-07",
     "price": 1.376,
-    "share": null
+    "share": 122.616
   },
   {
     "date": "2026-12-08",
     "price": 1.389,
-    "share": null
+    "share": 122.596
   },
   {
     "date": "2026-12-09",
     "price": 1.374,
-    "share": null
+    "share": 119.806
   },
   {
     "date": "2026-12-10",
     "price": 1.402,
-    "share": null
+    "share": 116.806
   },
   {
     "date": "2026-12-11",
     "price": 1.377,
-    "share": null
+    "share": 116.806
   },
   {
     "date": "2026-12-14",
     "price": 1.382,
-    "share": null
+    "share": 116.776
   },
   {
     "date": "2026-12-15",
     "price": 1.35,
-    "share": null
+    "share": 116.746
   },
   {
     "date": "2026-12-16",
     "price": 1.354,
-    "share": null
+    "share": 116.706
   },
   {
     "date": "2026-12-17",
     "price": 1.359,
-    "share": null
+    "share": 116.136
   },
   {
     "date": "2026-12-18",
     "price": 1.376,
-    "share": null
+    "share": 114.636
   }
 ]
