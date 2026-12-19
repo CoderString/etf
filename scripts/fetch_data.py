@@ -28,6 +28,7 @@ from __future__ import annotations
 import json
 import logging
 import sys
+import time
 import traceback
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
@@ -275,6 +276,25 @@ def _get_field(obj, candidates: list[str]):
     return None
 
 
+def _retry_call(fn, *, attempts: int = 3, delay_seconds: float = 3.0, label: str = ""):
+    """重试包装：对偶发网络错误（连接重置、网关 502 等）做几次短间隔重试。
+
+    最后一次失败会把异常原样抛出，交给调用方已有的 except 分支按原逻辑处理
+    （记录日志、保留旧数据），不改变失败时的行为，只是减少偶发抖动造成的
+    整体失败概率。
+    """
+    last_exc: Exception | None = None
+    for attempt in range(1, attempts + 1):
+        try:
+            return fn()
+        except Exception as e:  # noqa: BLE001
+            last_exc = e
+            if attempt < attempts:
+                log.warning("%s 第 %d/%d 次尝试失败：%s，%.0f 秒后重试", label, attempt, attempts, e, delay_seconds)
+                time.sleep(delay_seconds)
+    raise last_exc  # type: ignore[misc]
+
+
 def fetch_price_history(code: str, start_date: str, end_date: str) -> dict[str, float]:
     try:
         data = fetch_price_history_akshare(code, start_date, end_date)
@@ -370,10 +390,13 @@ def _szse_scale_range(start_date: str, end_date: str) -> dict[str, dict[str, flo
     try:
         import akshare as ak
 
-        df = ak.fund_scale_daily_szse(
-            start_date=start_date.replace("-", ""),
-            end_date=end_date.replace("-", ""),
-            symbol="ETF",
+        df = _retry_call(
+            lambda: ak.fund_scale_daily_szse(
+                start_date=start_date.replace("-", ""),
+                end_date=end_date.replace("-", ""),
+                symbol="ETF",
+            ),
+            label=f"[SZSE] {start_date}~{end_date} 份额抓取",
         )
     except Exception as e:  # noqa: BLE001
         log.warning("[SZSE] %s~%s 份额抓取失败：%s", start_date, end_date, e)
@@ -471,7 +494,7 @@ def _etf_spot_snapshot() -> tuple[Optional[str], dict[str, float]]:
     try:
         import akshare as ak
 
-        df = ak.fund_etf_spot_em()
+        df = _retry_call(ak.fund_etf_spot_em, label="ETF现货快照抓取")
         if df is not None and not df.empty:
             col_code = "代码" if "代码" in df.columns else None
             # 不同 akshare 版本列名不同：1.20.x 为「最新份额」
