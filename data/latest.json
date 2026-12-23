@@ -1,290 +1,290 @@
 [
   {
     "code": "510300",
-    "date": "2026-12-22",
-    "price": 4.032,
-    "chg_pct": -0.81,
-    "share": 673.3399,
-    "share_chg_pct": 4.74,
-    "share_delta": 30.474
+    "date": "2026-12-23",
+    "price": 4.003,
+    "chg_pct": -0.72,
+    "share": 670.6939,
+    "share_chg_pct": -0.39,
+    "share_delta": -2.646
   },
   {
     "code": "510050",
-    "date": "2026-12-22",
-    "price": 2.84,
-    "chg_pct": -0.11,
-    "share": 267.0817,
-    "share_chg_pct": 4.19,
-    "share_delta": 10.737
+    "date": "2026-12-23",
+    "price": 2.838,
+    "chg_pct": -0.07,
+    "share": 268.7647,
+    "share_chg_pct": 0.63,
+    "share_delta": 1.683
   },
   {
     "code": "510500",
-    "date": "2026-12-22",
-    "price": 6.524,
-    "chg_pct": -1.27,
-    "share": 145.9497,
-    "share_chg_pct": -3.39,
-    "share_delta": -5.12
+    "date": "2026-12-23",
+    "price": 6.412,
+    "chg_pct": -1.72,
+    "share": 145.0057,
+    "share_chg_pct": -0.65,
+    "share_delta": -0.944
   },
   {
     "code": "510880",
-    "date": "2026-12-22",
-    "price": 3.45,
-    "chg_pct": 0.76,
-    "share": 53.9868,
-    "share_chg_pct": -0.42,
-    "share_delta": -0.225
+    "date": "2026-12-23",
+    "price": 3.48,
+    "chg_pct": 0.87,
+    "share": 53.7318,
+    "share_chg_pct": -0.47,
+    "share_delta": -0.255
   },
   {
     "code": "588000",
-    "date": "2026-12-22",
-    "price": 1.353,
-    "chg_pct": -3.91,
-    "share": 1083.2367,
-    "share_chg_pct": 0.71,
-    "share_delta": 7.68
+    "date": "2026-12-23",
+    "price": 1.317,
+    "chg_pct": -2.66,
+    "share": 1078.7367,
+    "share_chg_pct": -0.42,
+    "share_delta": -4.5
   },
   {
     "code": "563350",
-    "date": "2026-12-22",
-    "price": 1.265,
-    "chg_pct": -0.08,
+    "date": "2026-12-23",
+    "price": 1.262,
+    "chg_pct": -0.24,
     "share": 1.6,
-    "share_chg_pct": -1.23,
-    "share_delta": -0.02
-  },
-  {
-    "code": "563360",
-    "date": "2026-12-22",
-    "price": 1.079,
-    "chg_pct": -1.19,
-    "share": 365.3899,
-    "share_chg_pct": -1.2,
-    "share_delta": -4.44
-  },
-  {
-    "code": "159919",
-    "date": "2026-12-22",
-    "price": 4.209,
-    "chg_pct": -0.89,
-    "share": 213.2302,
-    "share_chg_pct": -0.08,
-    "share_delta": -0.171
-  },
-  {
-    "code": "159915",
-    "date": "2026-12-22",
-    "price": 2.3,
-    "chg_pct": -3.4,
-    "share": 634.2645,
-    "share_chg_pct": 0.71,
-    "share_delta": 4.46
-  },
-  {
-    "code": "159901",
-    "date": "2026-12-22",
-    "price": 2.675,
-    "chg_pct": -2.23,
-    "share": 12.0883,
-    "share_chg_pct": -2.43,
-    "share_delta": -0.301
-  },
-  {
-    "code": "159912",
-    "date": "2026-12-22",
-    "price": 1.454,
-    "chg_pct": -1.96,
-    "share": 0.7345,
     "share_chg_pct": 0.0,
     "share_delta": 0.0
   },
   {
+    "code": "563360",
+    "date": "2026-12-23",
+    "price": 1.069,
+    "chg_pct": -0.93,
+    "share": 363.7399,
+    "share_chg_pct": -0.45,
+    "share_delta": -1.65
+  },
+  {
+    "code": "159919",
+    "date": "2026-12-23",
+    "price": 4.182,
+    "chg_pct": -0.64,
+    "share": 212.8522,
+    "share_chg_pct": -0.18,
+    "share_delta": -0.378
+  },
+  {
+    "code": "159915",
+    "date": "2026-12-23",
+    "price": 2.243,
+    "chg_pct": -2.48,
+    "share": 636.9945,
+    "share_chg_pct": 0.43,
+    "share_delta": 2.73
+  },
+  {
+    "code": "159901",
+    "date": "2026-12-23",
+    "price": 2.643,
+    "chg_pct": -1.2,
+    "share": 12.0883,
+    "share_chg_pct": 0.0,
+    "share_delta": 0.0
+  },
+  {
+    "code": "159912",
+    "date": "2026-12-23",
+    "price": 1.43,
+    "chg_pct": -1.65,
+    "share": 0.7595,
+    "share_chg_pct": 3.4,
+    "share_delta": 0.025
+  },
+  {
     "code": "159949",
-    "date": "2026-12-22",
-    "price": 1.005,
-    "chg_pct": -4.01,
-    "share": 264.4679,
-    "share_chg_pct": 2.04,
-    "share_delta": 5.29
+    "date": "2026-12-23",
+    "price": 0.979,
+    "chg_pct": -2.59,
+    "share": 269.8079,
+    "share_chg_pct": 2.02,
+    "share_delta": 5.34
   },
   {
     "code": "512880",
-    "date": "2026-12-22",
-    "price": 0.959,
-    "chg_pct": -0.42,
-    "share": 510.7229,
-    "share_chg_pct": -0.36,
-    "share_delta": -1.86
+    "date": "2026-12-23",
+    "price": 0.954,
+    "chg_pct": -0.52,
+    "share": 509.0529,
+    "share_chg_pct": -0.33,
+    "share_delta": -1.67
   },
   {
     "code": "512480",
-    "date": "2026-12-22",
-    "price": 0.767,
-    "chg_pct": -4.36,
-    "share": 217.3801,
-    "share_chg_pct": 0.82,
-    "share_delta": 1.76
+    "date": "2026-12-23",
+    "price": 0.746,
+    "chg_pct": -2.74,
+    "share": 217.2201,
+    "share_chg_pct": -0.07,
+    "share_delta": -0.16
   },
   {
     "code": "512170",
-    "date": "2026-12-22",
-    "price": 0.343,
-    "chg_pct": -1.15,
-    "share": 664.0282,
-    "share_chg_pct": -0.21,
-    "share_delta": -1.41
+    "date": "2026-12-23",
+    "price": 0.339,
+    "chg_pct": -1.17,
+    "share": 665.1582,
+    "share_chg_pct": 0.17,
+    "share_delta": 1.13
   },
   {
     "code": "512690",
-    "date": "2026-12-22",
-    "price": 0.475,
-    "chg_pct": 1.93,
-    "share": 291.9535,
-    "share_chg_pct": 0.63,
-    "share_delta": 1.818
+    "date": "2026-12-23",
+    "price": 0.473,
+    "chg_pct": -0.42,
+    "share": 293.7175,
+    "share_chg_pct": 0.6,
+    "share_delta": 1.764
   },
   {
     "code": "512800",
-    "date": "2026-12-22",
-    "price": 0.899,
-    "chg_pct": 1.47,
-    "share": 119.6428,
-    "share_chg_pct": -0.94,
-    "share_delta": -1.14
+    "date": "2026-12-23",
+    "price": 0.911,
+    "chg_pct": 1.33,
+    "share": 122.7688,
+    "share_chg_pct": 2.61,
+    "share_delta": 3.126
   },
   {
     "code": "515030",
-    "date": "2026-12-22",
-    "price": 1.239,
-    "chg_pct": -0.8,
-    "share": 12.8138,
-    "share_chg_pct": 0.87,
-    "share_delta": 0.11
+    "date": "2026-12-23",
+    "price": 1.221,
+    "chg_pct": -1.45,
+    "share": 12.6338,
+    "share_chg_pct": -1.4,
+    "share_delta": -0.18
   },
   {
     "code": "515790",
-    "date": "2026-12-22",
-    "price": 0.639,
-    "chg_pct": -2.14,
-    "share": 62.2349,
-    "share_chg_pct": -0.45,
-    "share_delta": -0.28
+    "date": "2026-12-23",
+    "price": 0.627,
+    "chg_pct": -1.88,
+    "share": 62.3349,
+    "share_chg_pct": 0.16,
+    "share_delta": 0.1
   },
   {
     "code": "515050",
-    "date": "2026-12-22",
-    "price": 0.613,
-    "chg_pct": -6.13,
-    "share": 176.3321,
-    "share_chg_pct": -2.76,
-    "share_delta": -5.0
+    "date": "2026-12-23",
+    "price": 0.586,
+    "chg_pct": -4.4,
+    "share": 177.4721,
+    "share_chg_pct": 0.65,
+    "share_delta": 1.14
   },
   {
     "code": "159928",
-    "date": "2026-12-22",
-    "price": 0.733,
-    "chg_pct": 1.24,
-    "share": 231.5463,
-    "share_chg_pct": 1.14,
-    "share_delta": 2.62
+    "date": "2026-12-23",
+    "price": 0.731,
+    "chg_pct": -0.27,
+    "share": 233.3063,
+    "share_chg_pct": 0.76,
+    "share_delta": 1.76
   },
   {
     "code": "159995",
-    "date": "2026-12-22",
-    "price": 0.831,
-    "chg_pct": -4.37,
-    "share": 257.9613,
-    "share_chg_pct": 1.1,
-    "share_delta": 2.8
+    "date": "2026-12-23",
+    "price": 0.808,
+    "chg_pct": -2.77,
+    "share": 259.2113,
+    "share_chg_pct": 0.48,
+    "share_delta": 1.25
   },
   {
     "code": "159992",
-    "date": "2026-12-22",
-    "price": 0.789,
-    "chg_pct": -1.25,
-    "share": 174.6118,
-    "share_chg_pct": 0.25,
-    "share_delta": 0.444
+    "date": "2026-12-23",
+    "price": 0.78,
+    "chg_pct": -1.14,
+    "share": 174.1078,
+    "share_chg_pct": -0.29,
+    "share_delta": -0.504
   },
   {
     "code": "159869",
-    "date": "2026-12-22",
-    "price": 0.929,
-    "chg_pct": 0.11,
-    "share": 78.3208,
-    "share_chg_pct": -1.1,
-    "share_delta": -0.87
+    "date": "2026-12-23",
+    "price": 0.925,
+    "chg_pct": -0.43,
+    "share": 78.3608,
+    "share_chg_pct": 0.05,
+    "share_delta": 0.04
   },
   {
     "code": "512100",
-    "date": "2026-12-22",
-    "price": 2.499,
-    "chg_pct": -2.04,
-    "share": 323.4922,
-    "share_chg_pct": -2.31,
-    "share_delta": -7.64
+    "date": "2026-12-23",
+    "price": 2.441,
+    "chg_pct": -2.32,
+    "share": 317.6122,
+    "share_chg_pct": -1.82,
+    "share_delta": -5.88
   },
   {
     "code": "563300",
-    "date": "2026-12-22",
-    "price": 1.192,
-    "chg_pct": -1.81,
-    "share": 53.3367,
-    "share_chg_pct": -2.87,
-    "share_delta": -1.575
+    "date": "2026-12-23",
+    "price": 1.162,
+    "chg_pct": -2.52,
+    "share": 52.9367,
+    "share_chg_pct": -0.75,
+    "share_delta": -0.4
   },
   {
     "code": "588170",
-    "date": "2026-12-22",
-    "price": 0.754,
-    "chg_pct": -5.87,
-    "share": 947.4345,
-    "share_chg_pct": 0.68,
-    "share_delta": 6.36
+    "date": "2026-12-23",
+    "price": 0.73,
+    "chg_pct": -3.18,
+    "share": 938.7945,
+    "share_chg_pct": -0.91,
+    "share_delta": -8.64
   },
   {
     "code": "159570",
-    "date": "2026-12-22",
-    "price": 1.359,
-    "chg_pct": -0.51,
-    "share": 111.946,
-    "share_chg_pct": -2.16,
-    "share_delta": -2.47
+    "date": "2026-12-23",
+    "price": 1.347,
+    "chg_pct": -0.88,
+    "share": 111.606,
+    "share_chg_pct": -0.3,
+    "share_delta": -0.34
   },
   {
     "code": "589720",
-    "date": "2026-12-22",
-    "price": 0.741,
-    "chg_pct": -2.11,
-    "share": 48.5282,
-    "share_chg_pct": 0.85,
-    "share_delta": 0.41
+    "date": "2026-12-23",
+    "price": 0.725,
+    "chg_pct": -2.16,
+    "share": 48.8882,
+    "share_chg_pct": 0.74,
+    "share_delta": 0.36
   },
   {
     "code": "516620",
-    "date": "2026-12-22",
-    "price": 0.856,
-    "chg_pct": -2.17,
-    "share": 4.7727,
-    "share_chg_pct": -1.24,
-    "share_delta": -0.06
+    "date": "2026-12-23",
+    "price": 0.843,
+    "chg_pct": -1.52,
+    "share": 4.7627,
+    "share_chg_pct": -0.21,
+    "share_delta": -0.01
   },
   {
     "code": "159611",
-    "date": "2026-12-22",
-    "price": 1.006,
-    "chg_pct": -0.3,
-    "share": 80.6236,
-    "share_chg_pct": 0.79,
-    "share_delta": 0.632
+    "date": "2026-12-23",
+    "price": 1.004,
+    "chg_pct": -0.2,
+    "share": 81.0716,
+    "share_chg_pct": 0.56,
+    "share_delta": 0.448
   },
   {
     "code": "515880",
-    "date": "2026-12-22",
-    "price": 0.393,
-    "chg_pct": -7.09,
-    "share": 598.8977,
-    "share_chg_pct": -1.0,
-    "share_delta": -6.02
+    "date": "2026-12-23",
+    "price": 0.376,
+    "chg_pct": -4.33,
+    "share": 594.8577,
+    "share_chg_pct": -0.67,
+    "share_delta": -4.04
   }
 ]
